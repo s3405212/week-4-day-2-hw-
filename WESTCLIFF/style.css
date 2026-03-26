@@ -1,0 +1,271 @@
+/* =========================
+   General
+   ========================= */
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.6;
+color: #333;
+background-color: #fff;
+}
+.container {
+width: 100%;
+margin: 0 auto;
+}
+/* =========================
+   Header
+   ========================= */
+header {
+width: 100%;
+min-height: 500px;
+padding-top: 3em;
+}
+#home header {
+background: no-repeat lightgrey url("images/Cliff_rock.jpg");
+background-size: cover;
+background-position: center;
+}
+#activities header {
+background: no-repeat lightgrey url("images/runfly.jpg");
+background-size: cover;
+background-position: center;
+}
+#contact header {
+background: no-repeat lightgrey url("images/Cliff_rock.jpg");
+background-size: cover;
+background-position: center;
+}
+#cliffs header {
+background: no-repeat lightgrey url("images/forest_cliff-2.jpg");
+background-size: cover;
+background-position: center;
+}
+/* =========================
+   Main Header
+   ========================= */
+.main-header {
+background-color: rgba(255, 255, 255, 0.78);
+width: 960px;
+min-height: 110px;
+margin: 2em auto 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: stretch;
+}
+/* =========================
+   Logo
+   ========================= */
+.logo {
+display: flex;
+align-items: center;
+padding: 0 30px;
+}
+.logo h3 {
+margin: 0;
+font-size: 3em;
+}
+/* =========================
+   Navigation
+   ========================= */
+.main-menu ul {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+}
+.main-menu ul li a {
+text-decoration: none;
+color: #333;
+font-weight: bold;
+padding: 20px;
+display: block;
+}
+.main-menu ul li a:hover {
+background-color: #bde36a;
+}
+.main-menu .active a {
+background-color: #9acb3c;
+color: #fff;
+}
+/* =========================
+   Main Content
+   ========================= */
+main {
+width: 90%;
+margin: 40px auto;
+}
+main h1,
+main h2 {
+color: #7aa119;
+}
+/* =========================
+   Clock
+   ========================= */
+#timeofday {
+background-color: #f0f0f0;
+text-align: center;
+padding: 10px;
+font-size: 1.1em;
+font-weight: bold;
+color: #333;
+}
+/* =========================
+   Partners
+   ========================= */
+.partners {
+margin-top: 30px;
+}
+.partners ul {
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.partners ul li {
+display: inline-block;
+}
+.partners ul li img {
+width: 100px;
+height: 100px;
+object-fit: cover;
+border: 2px solid #9acb3c;
+border-radius: 50%;
+padding: 3px;
+background-color: #fff;
+}
+/* =========================
+   Activities Table
+   ========================= */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+table caption {
+font-size: 1.2em;
+font-weight: bold;
+margin-bottom: 10px;
+color: #7aa119;
+}
+table th {
+background-color: #9acb3c;
+color: #fff;
+padding: 10px;
+text-align: left;
+}
+table td {
+padding: 10px;
+border-bottom: 1px solid #ccc;
+}
+table tbody tr:nth-child(even) {
+background-color: #f5f5f5;
+}
+table tbody tr:hover {
+background-color: #e8f0d8;
+}
+/* =========================
+   Cliff Images
+   ========================= */
+.cliff-images {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 20px;
+}
+.cliff-images img {
+width: calc(50% - 10px);
+height: 250px;
+object-fit: cover;
+border-radius: 4px;
+}
+/* =========================
+   Contact Page
+   ========================= */
+.contactinfo {
+margin: 20px 0;
+}
+form {
+margin-top: 30px;
+}
+fieldset {
+padding: 20px;
+border: 1px solid #ccc;
+}
+.textbox,
+.radios,
+.selectmenu,
+.commentbox,
+.randomcode,
+.button {
+margin-bottom: 20px;
+}
+.textbox label {
+display: block;
+margin-top: 10px;
+}
+.textbox input,
+.selectmenu select,
+.commentbox textarea {
+width: 100%;
+max-width: 500px;
+padding: 10px;
+border: 1px solid #ccc;
+}
+/* 驗證碼輸入框單獨設定 */
+.randomcode input {
+width: 260px;
+padding: 10px;
+border: 1px solid #ccc;
+vertical-align: middle;
+}
+/* =========================
+   Random Code
+   ========================= */
+#codes {
+display: inline-block;
+margin: 0 0 0 10px;
+padding: 8px 12px;
+min-width: 110px;
+background-color: #eee;
+color: #000;
+font-weight: bold;
+letter-spacing: 2px;
+border-radius: 4px;
+vertical-align: middle;
+}
+/* =========================
+   Button
+   ========================= */
+.button input {
+background-color: #ccc;
+color: white;
+border: none;
+padding: 10px 20px;
+}
+.button input:hover {
+background-color: #ccc;
+}
+/* =========================
+   Footer
+   ========================= */
+footer {
+margin-top: 40px;
+}
+#nondisclaimer {
+background-color: #f5f5f5;
+padding: 20px;
+overflow: hidden;
+}
+.copy {
+float: left;
+}
+.social {
+float: right;
+}
+#disclaimer {
+background-color: #e8f0d8;
+padding: 15px;
+text-align: center;
+}
